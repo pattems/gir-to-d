@@ -222,7 +222,7 @@ struct LinkedHashMap(Key, Value)
 	/**
 	 * Returns: true if this and that are equal.
 	 */
-	bool opEquals(inout typeof(this) that) inout nothrow pure @safe
+	bool opEquals(const typeof(this) that) const nothrow pure @safe
 	{
 		return data == that.data;
 	}
